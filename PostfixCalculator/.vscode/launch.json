@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run PostfixCalculator",
+            "request": "launch",
+            "mainClass": "PostfixCalculator",
+            "sourcePaths": ["src"],
+            "console": "integratedTerminal"
+        }
+    ]
+}

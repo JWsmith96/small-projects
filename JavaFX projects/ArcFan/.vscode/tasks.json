@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run ArcFan",
+            "type": "shell",
+            "command": "C:\\Users\\Joe\\AppData\\Local\\apache-maven-3.9.6\\bin\\mvn.cmd javafx:run",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}

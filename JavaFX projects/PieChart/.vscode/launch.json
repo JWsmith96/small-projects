@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run PieChart",
+            "request": "launch",
+            "mainClass": "com.mycompany.itc313assesment2a.App",
+            "vmArgs": "--module-path \"${env:USERPROFILE}/.m2/repository/org/openjfx\" --add-modules javafx.controls"
+        }
+    ]
+}

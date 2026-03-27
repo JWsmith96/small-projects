@@ -1,0 +1,19 @@
+# Compiled Java classes
+*.class
+
+# Maven build output
+target/
+
+# NetBeans project files
+nbproject/
+build/
+dist/
+nbactions.xml
+nb-configuration.xml
+
+# IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store

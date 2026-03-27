@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run SocialNetwork",
+            "request": "launch",
+            "mainClass": "SocialNetwork",
+            "sourcePaths": ["src"],
+            "console": "integratedTerminal"
+        }
+    ]
+}

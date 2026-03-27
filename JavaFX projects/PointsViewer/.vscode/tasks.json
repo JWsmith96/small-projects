@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run PointsViewer",
+            "type": "shell",
+            "command": "C:\\Users\\Joe\\AppData\\Local\\apache-maven-3.9.6\\bin\\mvn.cmd javafx:run",
+            "options": {
+                "cwd": "C:\\Users\\Joe\\Desktop\\Projects\\Small Projects\\JavaFX projects\\PointsViewer"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}
